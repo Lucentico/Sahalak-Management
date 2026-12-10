@@ -1,4 +1,4 @@
-# Sahalak
+# Sahalak.
 
 Sahalak is a Next.js application for local-market shop discovery and flexible work. Its product goal is to help businesses find people for short shifts or longer periods, while customers find shops in their market. Account flows, shop setup and review, worker activation, admin review, worker preferences, a matching inbox, worker applications and owner decisions, and a public market detail page are implemented. Internal market directions remain future work. Customer and worker dashboard redesigns are planned from the supplied HTML mockups after the worker application flow is in place.
 
